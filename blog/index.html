@@ -1,0 +1,163 @@
+
+<!DOCTYPE html><html lang="en" data-bs-theme="auto"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content=""><meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors"><meta name="generator" content="Astro v5.13.2"><title>Blog Template · Bootstrap v5.3</title><link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/blog/"><script src="/docs/5.3/assets/js/color-modes.js"></script><link href="/docs/5.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"><link rel="apple-touch-icon" href="/docs/5.3/assets/img/favicons/apple-touch-icon.png" sizes="180x180"><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"><link href="blog.css" rel="stylesheet"><style>.bd-placeholder-img{font-size:1.125rem;text-anchor:middle;-webkit-user-select:none;-moz-user-select:none;user-select:none}@media (min-width: 768px){.bd-placeholder-img-lg{font-size:3.5rem}}.b-example-divider{width:100%;height:3rem;background-color:#0000001a;border:solid rgba(0,0,0,.15);border-width:1px 0;box-shadow:inset 0 .5em 1.5em #0000001a,inset 0 .125em .5em #00000026}.b-example-vr{flex-shrink:0;width:1.5rem;height:100vh}.bi{vertical-align:-.125em;fill:currentColor}.nav-scroller{position:relative;z-index:2;height:2.75rem;overflow-y:hidden}.nav-scroller .nav{display:flex;flex-wrap:nowrap;padding-bottom:1rem;margin-top:-1px;overflow-x:auto;text-align:center;white-space:nowrap;-webkit-overflow-scrolling:touch}.btn-bd-primary{--bd-violet-bg: #712cf9;--bd-violet-rgb: 112.520718, 44.062154, 249.437846;--bs-btn-font-weight: 600;--bs-btn-color: var(--bs-white);--bs-btn-bg: var(--bd-violet-bg);--bs-btn-border-color: var(--bd-violet-bg);--bs-btn-hover-color: var(--bs-white);--bs-btn-hover-bg: #6528e0;--bs-btn-hover-border-color: #6528e0;--bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);--bs-btn-active-color: var(--bs-btn-hover-color);--bs-btn-active-bg: #5a23c8;--bs-btn-active-border-color: #5a23c8}.bd-mode-toggle{z-index:1500}.bd-mode-toggle .bi{width:1em;height:1em}.bd-mode-toggle .dropdown-menu .active .bi{display:block!important}
+</style></head> <body> <svg xmlns="http://www.w3.org/2000/svg" class="d-none"> <symbol id="check2" viewBox="0 0 16 16"> <path d="M13.854 3.646a.5.5 0 0 1 0 .708l-7 7a.5.5 0 0 1-.708 0l-3.5-3.5a.5.5 0 1 1 .708-.708L6.5 10.293l6.646-6.647a.5.5 0 0 1 .708 0z"></path> </symbol> <symbol id="circle-half" viewBox="0 0 16 16"> <path d="M8 15A7 7 0 1 0 8 1v14zm0 1A8 8 0 1 1 8 0a8 8 0 0 1 0 16z"></path> </symbol> <symbol id="moon-stars-fill" viewBox="0 0 16 16"> <path d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278z"></path> <path d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.734 1.734 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.734 1.734 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.734 1.734 0 0 0 1.097-1.097l.387-1.162zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732L13.863.1z"></path> </symbol> <symbol id="sun-fill" viewBox="0 0 16 16"> <path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"></path> </symbol> </svg> <div class="dropdown position-fixed bottom-0 end-0 mb-3 me-3 bd-mode-toggle"> <button class="btn btn-bd-primary py-2 dropdown-toggle d-flex align-items-center" id="bd-theme" type="button" aria-expanded="false" data-bs-toggle="dropdown" aria-label="Toggle theme (auto)"> <svg class="bi my-1 theme-icon-active" aria-hidden="true"><use href="#circle-half"></use></svg> <span class="visually-hidden" id="bd-theme-text">Toggle theme</span> </button> <ul class="dropdown-menu dropdown-menu-end shadow" aria-labelledby="bd-theme-text"> <li> <button type="button" class="dropdown-item d-flex align-items-center" data-bs-theme-value="light" aria-pressed="false"> <svg class="bi me-2 opacity-50" aria-hidden="true"><use href="#sun-fill"></use></svg>
+Light
+<svg class="bi ms-auto d-none" aria-hidden="true"><use href="#check2"></use></svg> </button> </li> <li> <button type="button" class="dropdown-item d-flex align-items-center" data-bs-theme-value="dark" aria-pressed="false"> <svg class="bi me-2 opacity-50" aria-hidden="true"><use href="#moon-stars-fill"></use></svg>
+Dark
+<svg class="bi ms-auto d-none" aria-hidden="true"><use href="#check2"></use></svg> </button> </li> <li> <button type="button" class="dropdown-item d-flex align-items-center active" data-bs-theme-value="auto" aria-pressed="true"> <svg class="bi me-2 opacity-50" aria-hidden="true"><use href="#circle-half"></use></svg>
+Auto
+<svg class="bi ms-auto d-none" aria-hidden="true"><use href="#check2"></use></svg> </button> </li> </ul> </div>  <svg xmlns="http://www.w3.org/2000/svg" class="d-none"> <symbol id="aperture" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"> <circle cx="12" cy="12" r="10"></circle> <path d="M14.31 8l5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16L3.95 6.06M14.31 16H2.83m13.79-4l-5.74 9.94"></path> </symbol> <symbol id="cart" viewBox="0 0 16 16"> <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l.84 4.479 9.144-.459L13.89 4H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"></path> </symbol> <symbol id="chevron-right" viewBox="0 0 16 16"> <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"></path> </symbol> </svg> <div class="container"> <header class="py-5 mb-4" style="background-color: #f1dfd2; border-bottom: 1px solid #e5e5e5;">
+  <div class="container text-center">
+    <h1 class="text-uppercase fw-light text-dark" style="letter-spacing: 12px; font-size: 3.5rem; margin-bottom: 0;">
+      ÖMER ÇETİN YALMAN
+    </h1>
+  </div>
+</header> <div class="nav-scroller py-1 mb-3 border-bottom"> <nav class="nav d-flex justify-content-between"> <a class="p-2 nav-item nav-link link-body-emphasis active" href="#">Anasayfa</a> <a class="nav-item nav-link link-body-emphasis" href="#">Hakkımda</a> <a class="p-2 nav-item nav-link link-body-emphasis" href="#">Yaptığım Projeler</a> <a class="p-2 nav-item nav-link link-body-emphasis" href="#">Yaptığım Tasarımlar</a> <a class="p-2 nav-item nav-link link-body-emphasis" href="#">Katıldığım Etkinlikler</a> <a class="p-2"nav-item nav-link link-body-emphasis" href="#">Uzmanlık Alanlarım</a> <a class="p-2"nav-item nav-link link-body-emphasis" href="#">İletişim No</a> <a class="p-2"nav-item nav-link link-body-emphasis" href="#">İletişim E-posta</a> <a class="p-2 nav-item nav-link link-body-emphasis" href="#">Yazılım</a> <a class="p-2 nav-item nav-link link-body-emphasis" href="#">C</a> <a class="p-2 nav-item nav-link link-body-emphasis" href="#">C++</a> <a class="nav-item nav-link link-body-emphasis" href="#">Örnek Kodlar</a> </nav> </div> </div> <main class="container"><div class="p-4 p-md-5 mb-4 rounded text-body-emphasis bg-dark text-white shadow-lg" style="background: linear-gradient(135deg, #2c3e50 0%, #000000 100%); border: 1px solid #d4af37;">
+  <div class="row align-items-center justify-content-center text-center"> <div class="col-lg-10">
+      <h1 class="display-4 fst-italic" style="color: #d4af37;">Dijital Öğrenci Kartvizit Projesi</h1>
+      <p class="lead my-3">Modern arayüz teknikleri ve Glassmorphism kullanılarak geliştirilmiş kişisel tanıtım projesi. İstiklal Üniversitesi kurumsal kimliğine uygun renk paleti ve responsive mimari üzerine bir çalışma.</p>
+      <hr style="border-color: #d4af37; opacity: 0.5;">
+      <p class="lead mb-0"><a href="#" class="text-white fw-bold text-decoration-none">Proje Detaylarını ve Kodlarını İncele →</a></p>
+    </div>
+  </div>
+</div><div class="row mb-2"> <div class="col-md-6">
+  <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative bg-white">
+    <div class="col p-4 d-flex flex-column position-static">
+      <strong class="d-inline-block mb-2" style="color: #4e73df;">Bootstrap & Web Geliştirme</strong>
+      <h3 class="mb-0">Öğrenci Yönetim Sistemi</h3>
+      <div class="mb-1 text-body-secondary">Mart 2026</div>
+      <p class="card-text mb-auto">SB Admin 2 altyapısı ile tasarlanmış; modern giriş paneli ve responsive kullanıcı arayüzü içeren web tabanlı otomasyon projesi.</p>
+      <a href="#" class="icon-link gap-1 icon-link-hover stretched-link" style="color: #4e73df;">
+        Projeyi İncele
+        <svg class="bi"><use xlink:href="#chevron-right"></use></svg>
+      </a>
+    </div>
+    <div class="col-auto d-none d-lg-block">
+  <img src="img/login.png" width="200" height="250" style="object-fit: cover;" alt="Giriş Paneli">
+</div>  </div>
+</div> </div> <div class="col-md-6">
+  <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative bg-white">
+    <div class="col p-4 d-flex flex-column position-static">
+      <strong class="d-inline-block mb-2 text-primary-emphasis">C# / WinForms</strong>
+      <h3 class="mb-0">Ajanda & Rehber VYS</h3>
+      <div class="mb-1 text-body-secondary">Mart 2026</div>
+      <p class="card-text mb-auto">Nesne yönelimli programlama (OOP) prensipleriyle hazırlanan, kullanıcı verilerini yöneten ve düzenleyen masaüstü ajanda uygulaması.</p>
+      <a href="#" class="icon-link gap-1 icon-link-hover stretched-link">
+        Detayları Gör
+        <svg class="bi"><use xlink:href="#chevron-right"></use></svg>
+      </a>
+    </div>
+   <div class="col-auto d-none d-lg-block" style="position: relative; width: 200px; height: 250px; background: #3b82f6; display: flex; align-items: center; justify-content: center; overflow: hidden; border-left: 1px solid #dee2e6;">
+    <div style="position: absolute; width: 100px; height: 100px; background: #60a5fa; border-radius: 50%; top: -20px; left: -20px; filter: blur(30px);"></div>
+    <div style="position: absolute; width: 80px; height: 80px; background: #1d4ed8; border-radius: 50%; bottom: -10px; right: -10px; filter: blur(25px);"></div>
+
+    <div style="position: relative; width: 160px; height: 210px; background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 15px; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);">
+        <i class="bi bi-person-lines-fill" style="font-size: 3.5rem; color: white; text-shadow: 0 0 10px rgba(0,0,0,0.3);"></i>
+        <div style="color: white; font-weight: bold; font-size: 0.8rem; margin-top: 10px; text-transform: uppercase; letter-spacing: 2px;">VYS 2026</div>
+        <div style="width: 30px; height: 2px; background: rgba(255,255,255,0.5); margin-top: 5px;"></div>
+        <div style="color: rgba(255,255,255,0.8); font-size: 0.7rem; margin-top: 5px;">C# .NET</div>
+    </div>
+</div>  </div>
+</div> <div class="row g-5"> <div class="col-md-8"> <h3 class="pb-4 mb-4 fst-italic border-bottom">
+Teknik Notlarım ve Proje Gelişim Süreçleri</h3> <article class="blog-post"> <h2 class="display-5 link-body-emphasis mb-1">Bootstrap ile Modern Bir Giriş Paneli Tasarımı</h2>
+<p class="blog-post-meta">25 Mart 2026, <a href="#">Ömer Çetin Yalman</a> tarafından</p>
+
+<p>Projelerimin vitrini olan giriş panellerinde, hem şıklığı hem de kullanım kolaylığını bir arada sunmayı hedefliyorum. Bu çalışmamda, <strong>Bootstrap</strong> kütüphanesini kullanarak bir Öğrenci Yönetim Bilgi Sistemi arayüzü hazırladım.</p>
+
+<hr>
+
+<h3>Neden Bootstrap Kullandım?</h3>
+<p>Bootstrap kullanmak, projenin telefon ve tabletlerde de mükemmel görünmesini sağlıyor. Tasarımda şunlara dikkat ettim:</p>
+<ul>
+  <li><strong>Hazır Bileşenler:</strong> Butonlar ve giriş kutuları ile standartlara uygun bir tasarım oluşturdum.</li>
+  <li><strong>Renk Uyumu:</strong> Profesyonel bir görünüm için kurumsal mavi tonlarını tercih ettim.</li>
+  <li><strong>Kolay Kullanım:</strong> Sade ve anlaşılır bir düzen kurdum.</li>
+</p> </article> <article class="blog-post"> <h2 class="display-5 link-body-emphasis mb-1">Başka bir blog yazısı</h2> <p class="blog-post-meta"> </p> </article> <article class="blog-post">
+  <h2 class="display-5 link-body-emphasis mb-1">C# ile Geliştirdiğim Kişisel Ajanda ve Rehber Uygulaması</h2>
+  <p class="blog-post-meta">15 Mart 2026, <a href="#">Ömer Çetin Yalman</a> tarafından</p>
+
+  <p>Yazılım dünyasına adım attığımdan beri en çok dikkatimi çeken konu, günlük hayattaki karmaşayı dijitalde nasıl düzenleyebileceğimiz oldu. Bu merakla yola çıkarak, hem bir <strong>Telefon Rehberi</strong> hem de bir <strong>Kişisel Ajanda</strong> görevini üstlenen bu masaüstü uygulamasını geliştirdim.</p>
+
+  <div class="row my-4 align-items-center">
+    <div class="col-md-6 text-center">
+      <div class="p-2 border rounded bg-light">
+        <img src="img/rehber.png" class="img-fluid rounded shadow-sm" alt="Telefon Rehberi Ekranı">
+        <p class="text-muted small mt-2 mb-0">Rehber Kayıt ve Arama Ekranı</p>
+      </div>
+    </div>
+    <div class="col-md-6 text-center">
+      <div class="p-2 border rounded bg-light">
+        <img src="img/ajanda.png" class="img-fluid rounded shadow-sm" alt="Ajanda Ekranı">
+        <p class="text-muted small mt-2 mb-0">Günlük Planlayıcı ve Notlar</p>
+      </div>
+    </div>
+  </div>
+
+  <p>Bu projeyi yaparken sadece kod yazmaya değil, uygulamanın gerçekten kullanışlı olmasına odaklandım. Rehber kısmında isimleri hızlıca bulabilmek, yeni birini eklerken hata yapmamak ve her şeyi tek bir ekrandan yönetebilmek benim için çok önemliydi.</p>
+
+  <h3>Peki Bu Uygulama Neler Sunuyor?</h3>
+  <p>Uygulamayı kullanırken her şeyin elimin altında olmasını istedim. İşte projenin öne çıkan tarafları:</p>
+  <ul>
+    <li><strong>Düzenli Rehber:</strong> Eskiden rehberler sadece isim ve numara tutardı. Ben burada aramayı çok kolaylaştıran, her kaydı saniyeler içinde bulup güncelleyebileceğiniz bir yapı kurdum.</li>
+    <li><strong>Akıllı Ajanda:</strong> Sadece bir takvim değil, aynı zamanda o güne ait önemli notlarınızı alabileceğiniz bir alan oluşturdum. Unutulmaması gereken görevleri burada saklıyorum.</li>
+    <li><strong>Sade Arayüz:</strong> Görsellik benim için her zaman önemli. Bu yüzden Windows’un o klasik, yorucu görünümlerinden kaçıp daha sade ve anlaşılır bir tasarım tercih ettim.</li>
+  </ul>
+
+  <p>C# dilini ve nesne yönelimli programlama mantığını en iyi kavradığım projelerden biri bu oldu. Kodların arkasında ciddi bir emek var ama sonuçta ortaya çıkan o düzenli ekran, tüm yorgunluğa değiyor. İleride bu uygulamayı daha da geliştirip içine küçük hatırlatıcı bildirimler de eklemeyi düşünüyorum.</p>
+</article> </div> <div class="col-md-4"> <div class="position-sticky" style="top: 2rem;"> <div class="p-4 mb-3 bg-body-tertiary rounded"> <h4 class="fst-italic">Hakkımda</h4> <p class="mb-0">Merhaba! Ben <strong>Ömer Çetin Yalman</strong>. Kahramanmaraş İstiklal Üniversitesi'nde Yazılım Mühendisliği 1. sınıf öğrencisiyim.</p> </div> <div> <h4 class="fst-italic"><div class="p-4">
+  <h4 class="fst-italic mb-3">Proje Katalogu</h4>
+  <ul class="list-unstyled">
+    <li>
+      <a class="d-flex flex-column flex-lg-row gap-3 align-items-start align-items-lg-center py-3 link-body-emphasis text-decoration-none border-top" href="#">
+        <div class="bg-dark bg-opacity-10 p-3 rounded">
+            <i class="bi bi-card-heading text-dark" style="font-size: 1.5rem;"></i>
+        </div>
+        <div class="col-lg-8">
+          <h6 class="mb-0">Dijital Kartvizit Tasarımı</h6>
+          <small class="text-body-secondary">Glassmorphism & Modern UI</small>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a class="d-flex flex-column flex-lg-row gap-3 align-items-start align-items-lg-center py-3 link-body-emphasis text-decoration-none border-top" href="#">
+        <div class="bg-primary bg-opacity-10 p-3 rounded">
+            <i class="bi bi-database-check text-primary" style="font-size: 1.5rem;"></i>
+        </div>
+        <div class="col-lg-8">
+          <h6 class="mb-0">Ajanda & Rehber VYS</h6>
+          <small class="text-body-secondary">C# WinForms / Veri Yönetimi</small>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a class="d-flex flex-column flex-lg-row gap-3 align-items-start align-items-lg-center py-3 link-body-emphasis text-decoration-none border-top" href="#">
+        <div class="bg-success bg-opacity-10 p-3 rounded">
+            <i class="bi bi-mortarboard-fill text-success" style="font-size: 1.5rem;"></i>
+        </div>
+        <div class="col-lg-8">
+          <h6 class="mb-0">Öğrenci Yönetim Paneli</h6>
+          <small class="text-body-secondary">Bootstrap & Web Otomasyonu</small>
+        </div>
+      </a>
+    </li>
+  </ul>
+</div>
+
+<div class="p-4 my-3 bg-light rounded border">
+  <h4 class="fst-italic">Teknoloji Yığınım</h4>
+  <div class="d-flex flex-wrap gap-2 mt-3">
+    <span class="badge rounded-pill bg-primary">C# / .NET</span>
+    <span class="badge rounded-pill bg-dark">Glassmorphism</span>
+    <span class="badge rounded-pill bg-info text-dark">Bootstrap 5</span>
+    <span class="badge rounded-pill bg-secondary">UI/UX Design</span>
+    <span class="badge rounded-pill bg-success">OOP</span>
+  </div>
+</div>
+
+<div class="p-4">
+  <h4 class="fst-italic">Bağlantılar</h4>
+  <ol class="list-unstyled">
+    <li><a href="https://github.com/omercetinyalman" class="text-decoration-none link-dark" target="_blank"><i class="bi bi-github me-2"></i>GitHub</a></li>
+    <li><a href="#" class="text-decoration-none link-primary" target="_blank"><i class="bi bi-linkedin me-2"></i>LinkedIn</a></li>
+  </ol>
+</div>

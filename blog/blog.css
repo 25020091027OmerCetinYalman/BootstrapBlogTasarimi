@@ -1,0 +1,14 @@
+/* blog.css dosyanın içine bunları yapıştır */
+
+body {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif; /* Başlıklar için daha zarif bir font */
+}
+
+.blog-header-logo {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+}
+
+/* Harflerin arasını açan özel stil (Eğer HTML içinde çalışmazsa diye buraya da ekledik) */
+.tracking-widest {
+  letter-spacing: 0.5em; /* Resimdeki o ferah aralık */
+}
